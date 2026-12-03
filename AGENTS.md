@@ -32,3 +32,4 @@ Claudeに見てほしい点（最大3つ）:
 - 外部への送信・公開・投稿・購入（Keitaの承認が要る。`approvals.md` に積む）
 - Claudeの指摘を無視する、または黙って部分的にだけ直す（直さない場合は理由をHANDOFFに書く）
 - `docs/` を触る（別事業の資料）
+- `companies/inputs/`・`companies/mentor/`・`companies/thinking-log/` を作業に使う、または成果物に引用する（Keita個人の記録。第三者の情報を含む）
